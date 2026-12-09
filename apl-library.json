@@ -1,20 +1,20 @@
 {
-  "name": "accelerated_scan",
-  "package": "accelerated-scan",
-  "version": "1.0.0",
-  "title": "مكتبة accelerated_scan — مكتبة accelerated_scan للغة APL للغة APL",
-  "description": "مكتبة accelerated_scan للغة APL. كلمات عربية للغة APL تلف حزمة accelerated_scan.",
-  "entry": "accelerated_scan_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "accelerated-scan"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "accelerated_scan"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-accelerated_scan"
+ "name": "accelerated_scan",
+ "package": "accelerated-scan",
+ "version": "1.0.0",
+ "title": "مكتبة accelerated_scan للغة APL",
+ "description": "مكتبة accelerated_scan للغة APL. كلمات عربية للغة APL تلف حزمة accelerated_scan.",
+ "entry": "accelerated_scan_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "accelerated-scan"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "accelerated_scan"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-accelerated_scan"
 }
